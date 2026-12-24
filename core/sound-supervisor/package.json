@@ -14,7 +14,7 @@
   "license": "Apache-2.0",
   "dependencies": {
     "@tmigone/pulseaudio": "^0.1.8",
-    "axios": "^0.19.2",
+    "axios": "^1.23.0",
     "cote": "^1.0.0",
     "express": "^4.17.1",
     "express-async-handler": "^1.1.4",
